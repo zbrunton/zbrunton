@@ -1,9 +1,8 @@
-## Hi there 👋
+# Zoe Brunton - physics & astro grad school applicant
+
+I'm a senior at the [University of Maryland, College Park](https://umd.edu), currently applying to graduate schools in particle astrophysics. 
 
 
-- First thing
-- Second thing
-- Third thing
 <!--
 **zbrunton/zbrunton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
