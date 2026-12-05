@@ -1,6 +1,6 @@
 # Zoe Brunton - physics & astro
 
-I'm a senior at the [University of Maryland, College Park](https://umd.edu), currently applying to graduate schools in particle astrophysics. 
+I'm a senior at the [University of Maryland, College Park](https://umd.edu), currently applying to graduate schools in particle astrophysics. Working on neutrino point source searches with IceCube.
 
 
 <!--
